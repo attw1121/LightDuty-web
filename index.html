@@ -163,12 +163,12 @@ kbd{background:#374151;border-radius:3px;padding:0 4px;font-size:11px;color:#fff
   <div class="sec">
     <h2>① 繪製結構體平面</h2>
     <div class="seg" id="toolSeg">
-      <button data-t="poly" class="on">多邊形</button>
-      <button data-t="rect">矩形</button>
-      <button data-t="circle">圓形</button>
       <button data-t="line">線</button>
-      <button data-t="select">選取/編輯</button>
+      <button data-t="rect">矩形</button>
+      <button data-t="poly" class="on">多邊形</button>
+      <button data-t="circle">圓形</button>
       <button data-t="ladder">爬梯</button>
+      <button data-t="select">選取/編輯</button>
     </div>
     <div id="ladBox" class="hint" style="display:none;margin-top:6px">點選平面上的踏板（跨）即於該處設置爬梯，再點一次取消。虛線框為可設置之跨（外側 1.8m 主跨）。<button id="btnLadReset" style="margin-top:4px;width:100%">恢復自動配置爬梯</button></div>
     <div class="row"><label>預設高程 H (m)</label><input id="defH" type="number" step="0.1" min="0.5" value="9"></div>
@@ -260,7 +260,7 @@ kbd{background:#374151;border-radius:3px;padding:0 4px;font-size:11px;color:#fff
 <div id="cadDlg" class="mdlg" style="display:none"><div class="gbox" role="dialog" aria-modal="true"><div class="ghd"><b id="cadDlgT">匯出DXF檔</b><button id="cadX" aria-label="關閉">×</button></div><div class="gbody"><div class="pr"><label>客戶名稱</label><input id="cdClient" type="text"><label>工程名稱</label><input id="cdProject" type="text"><label>繪圖</label><input id="cdMaker" type="text"><label>校核</label><input id="cdChecker" type="text"><label>日期</label><input id="cdDate" type="date"><label>圖號</label><input id="cdNo" type="text" placeholder="起始圖號，如 SUCOOT-001A；留白為 1/7…"><label>版次</label><input id="cdRev" type="text" placeholder="可留白"><label class="cdPdfOnly">列印顏色</label><select id="cdMono" class="cdPdfOnly"><option value="">彩色</option><option value="1">黑白</option></select></div><p class="gnote">以上資料填入圖框標題欄；圖名、比例、單位依各張圖面自動填寫；圖號自填入之起始圖號逐張編號（SUCOOT-001A、SUCOOT-002A…）。客戶名稱、工程名稱、繪圖（製表）與「匯出材料數量表 PDF」共用，下次自動帶入。</p></div><div class="gft"><button class="btn" id="cadCancel">取消</button><button class="btn pri" id="cadOk">匯出</button></div></div></div>
 <div id="pdfDlg" class="mdlg" style="display:none"><div class="gbox" role="dialog" aria-modal="true"><div class="ghd"><b id="pdfDlgT">匯出材料數量表 (PDF)</b><button id="pdfX" aria-label="關閉">×</button></div><div class="gbody"><div class="pr"><label>客戶名稱</label><input id="pdClient" type="text"><label>工程名稱</label><input id="pdProject" type="text"><label>業務</label><input id="pdSales" type="text"><label>製表</label><input id="pdMaker" type="text"><label>日期</label><input id="pdDate" type="date"><label>表名</label><input id="pdTitle" type="text"></div><details><summary>公司資訊（表頭）</summary><div class="pr"><label>公司名稱</label><input id="pdCompany" type="text"><label>地址</label><input id="pdAddress" type="text"><label>電話／傳真</label><input id="pdTel" type="text"><label>E-mail</label><input id="pdEmail" type="text"><label>附註</label><input id="pdNote" type="text" placeholder="顯示於合計下方，可留白"></div></details><p class="gnote" id="pdfInfo"></p></div><div class="gft"><button class="btn" id="pdfCancel">取消</button><button class="btn pri" id="pdfOk">匯出 PDF</button></div></div></div>
   <div id="mtools">
-    <div class="mrow" id="mTool"><button data-t="poly">多邊形</button><button data-t="rect">矩形</button><button data-t="circle">圓形</button><button data-t="line">線</button><button data-t="select">選取</button><button data-t="ladder">爬梯</button></div>
+    <div class="mrow" id="mTool"><button data-t="line">線</button><button data-t="rect">矩形</button><button data-t="poly">多邊形</button><button data-t="circle">圓形</button><button data-t="ladder">爬梯</button><button data-t="select">選取</button></div>
     <div class="mrow"><button data-v="2d" class="mv">2D</button><button data-v="3d" class="mv">3D</button><button data-v="elev" class="mv">立面</button><button data-k="Backspace">退一點</button><button data-k="Enter">完成</button><button data-k="Escape">取消</button><button data-k="undo">復原</button></div>
   </div>
 </main>
